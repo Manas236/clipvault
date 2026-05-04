@@ -1,0 +1,76 @@
+{
+  "version": 9,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "clipboard_interface.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "history_storage.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "history_manager.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "search_filter.py": {
+      "name": "search_filter.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "history_storage.py"
+      ],
+      "failures": 2
+    },
+    "data_exporter.py": {
+      "name": "data_exporter.py",
+      "module": "storage",
+      "status": "skipped",
+      "dependencies": [
+        "history_storage.py"
+      ],
+      "failures": 1
+    },
+    "clipboard_monitor.py": {
+      "name": "clipboard_monitor.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "clipboard_interface.py",
+        "history_manager.py",
+        "config.py"
+      ],
+      "failures": 2
+    },
+    "interactive_selector.py": {
+      "name": "interactive_selector.py",
+      "module": "cli",
+      "status": "skipped",
+      "dependencies": [
+        "history_manager.py",
+        "clipboard_interface.py",
+        "search_filter.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-04T13:53:22.006872"
+}
